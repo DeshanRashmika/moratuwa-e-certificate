@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CoffieZer - Artisan Coffee Shop</title>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">CoffieZer</div>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#hours">Hours</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Welcome to CoffieZer</h1>
+            <p>Where Every Cup Tells a Story</p>
+        </div>    </section>
+    <div class="container" id="menu">
+        <h2 style="text-align: center; color: #0000005d; font-size: 2.5rem; margin-bottom: 1rem;">Our Signature Drinks</h2>
+        <div class="menu-grid">
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=400" alt="Espresso">
+                <div class="menu-item-content">
+                    <h3>Classic Espresso</h3>
+                    <p>Rich and bold, our signature espresso shot crafted from premium Ethiopian beans.</p>
+                    <p><strong>$3.50</strong></p>
+                </div>
+            </div>
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=400" alt="Cappuccino">
+                <div class="menu-item-content">
+                    <h3>Creamy Cappuccino</h3>
+                    <p>Perfectly balanced espresso with velvety steamed milk and foam art.</p>
+                    <p><strong>$4.75</strong></p>
+                </div>
+            </div>
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=400" alt="Latte">
+                <div class="menu-item-content">
+                    <h3>Vanilla Latte</h3>
+                    <p>Smooth espresso blended with vanilla syrup and steamed milk.</p>
+                    <p><strong>$5.25</strong></p>
+                </div>
+            </div>
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1517487881594-2787fef5ebf7?w=400" alt="Cold Brew">
+                <div class="menu-item-content">
+                    <h3>Cold Brew</h3>
+                    <p>Smooth, refreshing coffee steeped for 24 hours for maximum flavor.</p>
+                    <p><strong>$4.50</strong></p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <section class="features" id="features">
+        <h2>Why Choose CoffieZer?</h2>
+        <ul>
+            <li><strong>Ethically Sourced Beans:</strong> We partner directly with farmers to ensure fair trade and sustainable practices.</li>
+            <li><strong>Expert Baristas:</strong> Our team is trained in the art and science of coffee making with years of experience.</li>
+            <li><strong>Cozy Atmosphere:</strong> Comfortable seating, free WiFi, and a welcoming environment for work or relaxation.</li>
+            <li><strong>Fresh Daily Roasting:</strong> We roast our beans in-house every morning for maximum freshness and flavor.</li>
+            <li><strong>Community Focused:</strong> Local art displays, live music events, and support for neighborhood initiatives.</li>
+        </ul>
+    </section>
+
+    <div class="container hours-section" id="hours">
+        <h2>Opening Hours</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Day</th>
+                    <th>Hours</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Monday - Friday</td>
+                    <td>6:00 AM - 8:00 PM</td>
+                </tr>
+                <tr>
+                    <td>Saturday</td>
+                    <td>7:00 AM - 9:00 PM</td>
+                </tr>
+                <tr>
+                    <td>Sunday</td>
+                    <td>7:00 AM - 7:00 PM</td>
+                </tr>
+                <tr>
+                    <td>Holidays</td>
+                    <td>8:00 AM - 5:00 PM</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <section class="calculator" id="contact">
+        <h2>Coffee Cost Calculator</h2>
+        <div class="calc-container">
+            <p style="margin-bottom: 1rem; text-align: center;">Calculate your monthly coffee budget!</p>
+            <div class="calc-input">
+                <input type="number" id="cupsPerDay" placeholder="Cups per day" min="0">
+                <input type="number" id="pricePerCup" placeholder="Price per cup ($)" min="0" step="0.01">
+            </div>
+            <button class="calc-button" onclick="calculateMonthlyCost()">Calculate Monthly Cost</button>
+            <div class="calc-result" id="result">Enter values and click Calculate</div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 CoffieZer Coffee Shop. All rights reserved.</p>
+         <p>Sri lanka,Mawanella, Kegalle City | Phone: (555) 123-4567 | Email: hello@coffiezer.com</p>
+    </footer>
+    </footer>
+
+ <script src="app.js"></script>
+</body>
+</html>
